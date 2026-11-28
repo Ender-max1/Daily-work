@@ -45,7 +45,7 @@
 
 - A ~20 MB MP4 push took about 4 s; no LFS needed.
 - All three passed the QA gate: 1080×1920 H.264 yuv420p 24 fps + AAC, about −14 LUFS, no black frames (blackdetect), no silence over 1.5 s, captions legible at 69% height.
-- Total wall time was about 3 h, including about 1 h of first-run setup and debugging. Chaining render → post → next render (`/tmp/work/chain.sh` pattern) kept the CPU busy while QA happened in parallel.
+- Total wall time was about 3 h, including about 1 h of first-run setup and debugging. Chaining render → post → next render (`pipeline/run_queue.sh`) kept the CPU busy while QA happened in parallel.
 
 ### Next-run improvement plan
 1. Faces read only from the front: add a shot-level check that warns when the camera sees the back of the speaking/focused character's head, unless the screenplay allows it.
