@@ -1,0 +1,1865 @@
+{
+ "id": "itt002-bored",
+ "title": "In This Town, You Never Say \"I'm Bored\"",
+ "tone": "absurd-funny",
+ "logline": "One kid breaks the town's oldest rule out of pure boredom, and the entire town shows up to entertain him. For three days.",
+ "hook_text": "IN THIS TOWN,\nNEVER SAY\n\"I'M BORED\"",
+ "music": "comedic",
+ "narrator": {
+  "voice": "en-us-ryan-medium",
+  "length_scale": 1.08,
+  "noise": 0.45,
+  "noise_w": 0.5
+ },
+ "voices": {
+  "me": {
+   "voice": "en-us-ryan-medium",
+   "length_scale": 1.25,
+   "noise": 0.4
+  },
+  "mayor": {
+   "voice": "en-us-ryan-medium",
+   "length_scale": 0.88,
+   "noise": 0.75,
+   "noise_w": 0.9
+  },
+  "sister": {
+   "voice": "en-us-amy-low",
+   "length_scale": 1.2,
+   "noise": 0.6
+  }
+ },
+ "pause": 0.36,
+ "characters": {
+  "me": {
+   "desc": "narrator, 11: sunflower-yellow tee, green shorts-pants, black spiky hair",
+   "shirt": [
+    0.98,
+    0.78,
+    0.12
+   ],
+   "pants": [
+    0.18,
+    0.45,
+    0.25
+   ],
+   "skin": [
+    0.72,
+    0.5,
+    0.35
+   ],
+   "hair": {
+    "style": "spiky",
+    "color": [
+     0.07,
+     0.06,
+     0.06
+    ]
+   },
+   "scale": 0.88
+  },
+  "dad": {
+   "desc": "dad: denim-blue shirt, khaki pants, red cap",
+   "shirt": [
+    0.2,
+    0.36,
+    0.72
+   ],
+   "pants": [
+    0.72,
+    0.62,
+    0.42
+   ],
+   "skin": [
+    0.72,
+    0.5,
+    0.35
+   ],
+   "sleeves": "long",
+   "hair": {
+    "style": "cap",
+    "color": [
+     0.8,
+     0.15,
+     0.12
+    ]
+   },
+   "scale": 1.05
+  },
+  "pell": {
+   "desc": "Mrs. Pell, neighbor: lavender cardigan, plum skirt, white bun, glasses",
+   "shirt": [
+    0.72,
+    0.62,
+    0.88
+   ],
+   "pants": [
+    0.42,
+    0.25,
+    0.45
+   ],
+   "skin": [
+    0.96,
+    0.8,
+    0.68
+   ],
+   "sleeves": "long",
+   "hair": {
+    "style": "bun",
+    "color": [
+     0.92,
+     0.92,
+     0.92
+    ]
+   },
+   "face": {
+    "glasses": true,
+    "lashes": true
+   },
+   "scale": 0.95
+  },
+  "mailman": {
+   "desc": "the mailman: sky-blue shirt, navy pants and cap, grey mustache",
+   "shirt": [
+    0.55,
+    0.72,
+    0.92
+   ],
+   "pants": [
+    0.12,
+    0.16,
+    0.35
+   ],
+   "skin": [
+    0.9,
+    0.7,
+    0.55
+   ],
+   "hair": {
+    "style": "cap",
+    "color": [
+     0.12,
+     0.16,
+     0.35
+    ]
+   },
+   "face": {
+    "mustache": true,
+    "mustache_col": [
+     0.55,
+     0.55,
+     0.55
+    ]
+   },
+   "scale": 1.0
+  },
+  "mayor": {
+   "desc": "the mayor: black suit with red chest square, top hat with red band, big brown mustache",
+   "shirt": [
+    0.1,
+    0.1,
+    0.13
+   ],
+   "pants": [
+    0.1,
+    0.1,
+    0.13
+   ],
+   "skin": [
+    0.95,
+    0.78,
+    0.62
+   ],
+   "sleeves": "long",
+   "logo": [
+    0.75,
+    0.1,
+    0.1
+   ],
+   "hair": {
+    "style": "tophat",
+    "color": [
+     0.06,
+     0.06,
+     0.07
+    ],
+    "band": [
+     0.75,
+     0.1,
+     0.1
+    ]
+   },
+   "face": {
+    "mustache": true,
+    "mustache_col": [
+     0.35,
+     0.2,
+     0.1
+    ]
+   },
+   "scale": 1.1
+  },
+  "sister": {
+   "desc": "little sister, 6: pink tee, white pants, brown pigtails",
+   "shirt": [
+    0.96,
+    0.5,
+    0.7
+   ],
+   "pants": [
+    0.92,
+    0.92,
+    0.95
+   ],
+   "skin": [
+    0.72,
+    0.5,
+    0.35
+   ],
+   "hair": {
+    "style": "pigtails",
+    "color": [
+     0.3,
+     0.18,
+     0.08
+    ]
+   },
+   "face": {
+    "lashes": true
+   },
+   "scale": 0.72
+  },
+  "drummer": {
+   "desc": "marching band: red jacket, white pants, white cap",
+   "shirt": [
+    0.78,
+    0.1,
+    0.1
+   ],
+   "pants": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "skin": [
+    0.9,
+    0.7,
+    0.55
+   ],
+   "sleeves": "long",
+   "belt": [
+    0.95,
+    0.8,
+    0.2
+   ],
+   "hair": {
+    "style": "cap",
+    "color": [
+     0.96,
+     0.96,
+     0.96
+    ]
+   },
+   "scale": 1.0
+  },
+  "drummer2": {
+   "desc": "marching band (variant skin)",
+   "shirt": [
+    0.78,
+    0.1,
+    0.1
+   ],
+   "pants": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "skin": [
+    0.45,
+    0.3,
+    0.2
+   ],
+   "sleeves": "long",
+   "belt": [
+    0.95,
+    0.8,
+    0.2
+   ],
+   "hair": {
+    "style": "cap",
+    "color": [
+     0.96,
+     0.96,
+     0.96
+    ]
+   },
+   "scale": 1.0
+  },
+  "towny1": {
+   "desc": "townsperson: green hoodie, curly orange hair",
+   "shirt": [
+    0.3,
+    0.7,
+    0.35
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.3
+   ],
+   "skin": [
+    0.96,
+    0.8,
+    0.68
+   ],
+   "sleeves": "long",
+   "hair": {
+    "style": "curly",
+    "color": [
+     0.85,
+     0.4,
+     0.12
+    ]
+   },
+   "scale": 0.95
+  },
+  "towny2": {
+   "desc": "townsperson: orange tee, blue beanie",
+   "shirt": [
+    0.95,
+    0.5,
+    0.15
+   ],
+   "pants": [
+    0.2,
+    0.3,
+    0.55
+   ],
+   "skin": [
+    0.55,
+    0.38,
+    0.26
+   ],
+   "hair": {
+    "style": "beanie",
+    "color": [
+     0.2,
+     0.4,
+     0.8
+    ]
+   },
+   "scale": 1.0
+  }
+ },
+ "sets": {
+  "living": {
+   "type": "room",
+   "variant": "living",
+   "mood": "day",
+   "seed": "bored-home",
+   "wall": [
+    0.7,
+    0.85,
+    0.8
+   ],
+   "couch": [
+    0.9,
+    0.45,
+    0.25
+   ],
+   "window_x": -2.5
+  },
+  "street": {
+   "type": "street",
+   "mood": "day",
+   "seed": "bored-lane",
+   "home": {
+    "x": 0,
+    "wall": [
+     0.98,
+     0.85,
+     0.6
+    ],
+    "roof": [
+     0.3,
+     0.45,
+     0.3
+    ],
+    "door": [
+     0.2,
+     0.35,
+     0.6
+    ]
+   },
+   "lamp_x": [
+    -36,
+    -27,
+    -18,
+    -9,
+    9,
+    18,
+    27,
+    36
+   ]
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, you never say the words, I'm bored.",
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "set": "living",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        0.5,
+        5.4
+       ],
+       "action": "slump",
+       "yaw": 0,
+       "expr": "sleepy",
+       "z": 0.5
+      }
+     ],
+     "camera": {
+      "type": "dolly_in",
+      "target": "me",
+      "dist": 7,
+      "dist_end": 3.6,
+      "az": 0,
+      "aim_h": 1.9
+     }
+    }
+   ]
+  },
+  {
+   "text": "Nobody tells you why. My dad just goes pale and changes the subject.",
+   "shots": [
+    {
+     "set": "living",
+     "actors": [
+      {
+       "char": "dad",
+       "pos": [
+        -2.2,
+        3.2
+       ],
+       "action": "talk",
+       "look_at": "me",
+       "expr": "worried",
+       "segments": [
+        {
+         "at": 0.55,
+         "action": "shrug",
+         "expr": "worried"
+        }
+       ]
+      },
+      {
+       "char": "me",
+       "pos": [
+        0.5,
+        5.4
+       ],
+       "action": "slump",
+       "yaw": 0,
+       "expr": "sus",
+       "z": 0.5
+      }
+     ],
+     "camera": {
+      "type": "ots",
+      "target": "me",
+      "target2": "dad",
+      "side": -1
+     }
+    }
+   ]
+  },
+  {
+   "text": "So, on the slowest Sunday in human history, I said it. Out loud.",
+   "sfx": [
+    {
+     "name": "clock",
+     "at": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "set": "living",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        0.5,
+        5.4
+       ],
+       "action": "slump",
+       "yaw": 0,
+       "expr": "sleepy",
+       "z": 0.5
+      }
+     ],
+     "camera": {
+      "type": "high",
+      "target": "me",
+      "dist": 4,
+      "height": 5.2,
+      "az": 30
+     }
+    },
+    {
+     "set": "living",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        0.5,
+        5.4
+       ],
+       "action": "slump",
+       "yaw": 0,
+       "expr": "sus",
+       "z": 0.5
+      }
+     ],
+     "camera": {
+      "type": "push_in",
+      "target": "me",
+      "dist": 4.2,
+      "dist_end": 2.4,
+      "az": -15,
+      "aim_h": 1.95
+     }
+    }
+   ]
+  },
+  {
+   "text": "I'm bored.",
+   "speaker": "me",
+   "pause": 0.6,
+   "shots": [
+    {
+     "set": "living",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        0.5,
+        5.4
+       ],
+       "action": "slump",
+       "yaw": 0,
+       "expr": "neutral",
+       "talking": true,
+       "z": 0.5
+      }
+     ],
+     "camera": {
+      "type": "closeup",
+      "target": "me",
+      "dist": 2.3,
+      "az": 0,
+      "aim_h": 1.95
+     }
+    }
+   ]
+  },
+  {
+   "text": "Somewhere outside, a trumpet answered.",
+   "sfx": [
+    {
+     "name": "trumpet",
+     "at": 0.15
+    }
+   ],
+   "shots": [
+    {
+     "set": "living",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        0.5,
+        5.4
+       ],
+       "action": "slump",
+       "yaw": 0,
+       "expr": "surprised",
+       "turn_to": 150,
+       "turn_span": [
+        0.15,
+        0.4
+       ],
+       "z": 0.5
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "dist": 5,
+      "az": -35,
+      "aim_h": 1.9
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then a drum. Then about forty drums.",
+   "sfx": [
+    {
+     "name": "drums",
+     "at": 0.1
+    },
+    {
+     "name": "drums",
+     "at": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "drummer",
+       "pos": [
+        -10,
+        -0.6
+       ],
+       "action": "drum",
+       "yaw": 0,
+       "to": [
+        -6,
+        -0.6
+       ],
+       "expr": "grin"
+      },
+      {
+       "char": "drummer2",
+       "pos": [
+        -12,
+        -0.6
+       ],
+       "action": "drum",
+       "yaw": 0,
+       "to": [
+        -8,
+        -0.6
+       ],
+       "phase": 0.2,
+       "expr": "grin"
+      },
+      {
+       "char": "drummer",
+       "pos": [
+        -14,
+        -0.6
+       ],
+       "action": "drum",
+       "yaw": 0,
+       "to": [
+        -10,
+        -0.6
+       ],
+       "phase": 0.4,
+       "expr": "grin",
+       "as": "drummer_b"
+      },
+      {
+       "char": "drummer2",
+       "pos": [
+        -16,
+        -0.6
+       ],
+       "action": "drum",
+       "yaw": 0,
+       "to": [
+        -12,
+        -0.6
+       ],
+       "phase": 0.1,
+       "expr": "grin",
+       "as": "drummer2_b"
+      }
+     ],
+     "props": [
+      {
+       "type": "drum",
+       "name": "dd0",
+       "pos": [
+        -10,
+        -1.25,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ],
+       "anim": {
+        "type": "move",
+        "to": [
+         -6,
+         -1.25,
+         0.75
+        ],
+        "ease": true
+       }
+      },
+      {
+       "type": "drum",
+       "name": "dd1",
+       "pos": [
+        -12,
+        -1.25,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ],
+       "anim": {
+        "type": "move",
+        "to": [
+         -8,
+         -1.25,
+         0.75
+        ],
+        "ease": true
+       }
+      },
+      {
+       "type": "drum",
+       "name": "dd2",
+       "pos": [
+        -14,
+        -1.25,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ],
+       "anim": {
+        "type": "move",
+        "to": [
+         -10,
+         -1.25,
+         0.75
+        ],
+        "ease": true
+       }
+      },
+      {
+       "type": "drum",
+       "name": "dd3",
+       "pos": [
+        -16,
+        -1.25,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ],
+       "anim": {
+        "type": "move",
+        "to": [
+         -12,
+         -1.25,
+         0.75
+        ],
+        "ease": true
+       }
+      }
+     ],
+     "camera": {
+      "type": "pan",
+      "target": "drummer",
+      "dist": 9,
+      "az": -15,
+      "travel": 5,
+      "smooth": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "text": "The whole town was on our front lawn.",
+   "sfx": [
+    {
+     "name": "crowd_cheer",
+     "at": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "drummer",
+       "pos": [
+        -4.5,
+        2.2
+       ],
+       "action": "drum",
+       "phase": 0.1,
+       "expr": "grin"
+      },
+      {
+       "char": "drummer2",
+       "pos": [
+        4.5,
+        2.2
+       ],
+       "action": "drum",
+       "phase": 0.3,
+       "expr": "grin"
+      },
+      {
+       "char": "towny1",
+       "pos": [
+        -2.6,
+        3.0
+       ],
+       "action": "cheer",
+       "phase": 0.2,
+       "expr": "grin"
+      },
+      {
+       "char": "towny2",
+       "pos": [
+        2.6,
+        3.0
+       ],
+       "action": "dance",
+       "expr": "grin"
+      },
+      {
+       "char": "pell",
+       "pos": [
+        -6.5,
+        3.2
+       ],
+       "action": "juggle",
+       "expr": "smile"
+      },
+      {
+       "char": "me",
+       "pos": [
+        0,
+        4.0
+       ],
+       "action": "idle",
+       "yaw": 0,
+       "expr": "surprised"
+      }
+     ],
+     "props": [
+      {
+       "type": "drum",
+       "name": "d1",
+       "pos": [
+        -4.5,
+        1.55,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ]
+      },
+      {
+       "type": "drum",
+       "name": "d2",
+       "pos": [
+        4.5,
+        1.55,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ]
+      },
+      {
+       "type": "confetti",
+       "name": "conf",
+       "pos": [
+        0,
+        2,
+        0
+       ]
+      }
+     ],
+     "camera": {
+      "type": "wide",
+      "target": "me",
+      "dist": 13,
+      "dist_end": 10,
+      "height": 6.5,
+      "az": 0,
+      "lens": 26
+     }
+    }
+   ]
+  },
+  {
+   "text": "Dad just stood in the doorway and whispered, I warned you.",
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "dad",
+       "pos": [
+        0,
+        4.1
+       ],
+       "action": "stare",
+       "yaw": 0,
+       "expr": "sus"
+      }
+     ],
+     "camera": {
+      "type": "push_in",
+      "target": "dad",
+      "dist": 4.5,
+      "dist_end": 2.8,
+      "az": 0,
+      "aim_h": 2.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mrs. Pell from next door was juggling her own garden gnomes.",
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "pell",
+       "pos": [
+        -6.5,
+        3.2
+       ],
+       "action": "juggle",
+       "yaw": 0,
+       "expr": "grin"
+      }
+     ],
+     "props": [
+      {
+       "type": "sphere",
+       "name": "g0",
+       "pos": [
+        -6.5,
+        2.4,
+        2.0
+       ],
+       "size": [
+        0.32
+       ],
+       "color": [
+        0.9,
+        0.15,
+        0.15
+       ],
+       "anim": {
+        "type": "juggle",
+        "phase": 0,
+        "freq": 1.1
+       }
+      },
+      {
+       "type": "sphere",
+       "name": "g1",
+       "pos": [
+        -6.5,
+        2.4,
+        2.0
+       ],
+       "size": [
+        0.32
+       ],
+       "color": [
+        0.2,
+        0.6,
+        0.25
+       ],
+       "anim": {
+        "type": "juggle",
+        "phase": 0.33,
+        "freq": 1.1
+       }
+      },
+      {
+       "type": "sphere",
+       "name": "g2",
+       "pos": [
+        -6.5,
+        2.4,
+        2.0
+       ],
+       "size": [
+        0.32
+       ],
+       "color": [
+        0.25,
+        0.45,
+        0.9
+       ],
+       "anim": {
+        "type": "juggle",
+        "phase": 0.66,
+        "freq": 1.1
+       }
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "pell",
+      "dist": 4.6,
+      "az": 15,
+      "aim_h": 2.0
+     }
+    }
+   ]
+  },
+  {
+   "text": "The mailman did a backflip off his truck. He is sixty-one.",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.1
+    },
+    {
+     "name": "boing",
+     "at": 0.35
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "mailman",
+       "pos": [
+        6,
+        -2.0
+       ],
+       "action": "flip",
+       "yaw": 180,
+       "z": 1.4,
+       "z_to": 0.0,
+       "z_span": [
+        0.2,
+        0.55
+       ],
+       "expr": "grin",
+       "segments": [
+        {
+         "at": 0.6,
+         "action": "cheer",
+         "expr": "grin"
+        }
+       ]
+      }
+     ],
+     "props": [
+      {
+       "type": "truck",
+       "name": "mtruck",
+       "pos": [
+        6,
+        -4.6,
+        0
+       ],
+       "color": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "text": "MAIL"
+      }
+     ],
+     "camera": {
+      "pos": [
+       13.5,
+       0.5,
+       2.2
+      ],
+      "pos_end": [
+       12.5,
+       0.2,
+       2.3
+      ],
+      "look": [
+       6,
+       -2.0,
+       2.3
+      ],
+      "lens": 24
+     }
+    }
+   ]
+  },
+  {
+   "text": "And then, the mayor came out of a cake.",
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.4
+    },
+    {
+     "name": "crowd_cheer",
+     "at": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "mayor",
+       "pos": [
+        0,
+        0.2
+       ],
+       "action": "cheer",
+       "yaw": 0,
+       "z": -2.9,
+       "z_to": 0.9,
+       "z_span": [
+        0.3,
+        0.5
+       ],
+       "expr": "grin"
+      }
+     ],
+     "props": [
+      {
+       "type": "cake",
+       "name": "cake",
+       "pos": [
+        0,
+        0.2,
+        0
+       ],
+       "color": [
+        0.95,
+        0.85,
+        0.7
+       ]
+      },
+      {
+       "type": "confetti",
+       "name": "conf",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "camera": {
+      "type": "dolly_in",
+      "target": "mayor",
+      "dist": 9,
+      "dist_end": 6.5,
+      "az": 0,
+      "height": 3.2
+     }
+    }
+   ]
+  },
+  {
+   "text": "We've been rehearsing for twelve years!",
+   "speaker": "mayor",
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "mayor",
+       "pos": [
+        0,
+        0.2
+       ],
+       "action": "talk",
+       "yaw": 0,
+       "z": 0.9,
+       "expr": "grin"
+      }
+     ],
+     "props": [
+      {
+       "type": "cake",
+       "name": "cake",
+       "pos": [
+        0,
+        0.2,
+        0
+       ],
+       "color": [
+        0.95,
+        0.85,
+        0.7
+       ]
+      }
+     ],
+     "camera": {
+      "type": "low",
+      "target": "mayor",
+      "dist": 3.8,
+      "height": 1.6,
+      "az": 10,
+      "aim_h": 2.6
+     }
+    }
+   ]
+  },
+  {
+   "text": "It did not stop. Lunch. Dinner. A marching band at midnight.",
+   "sfx": [
+    {
+     "name": "drums",
+     "at": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "mood": "dusk",
+     "actors": [
+      {
+       "char": "towny1",
+       "pos": [
+        -2,
+        2
+       ],
+       "action": "dance",
+       "expr": "grin"
+      },
+      {
+       "char": "towny2",
+       "pos": [
+        2,
+        2
+       ],
+       "action": "dance",
+       "phase": 0.3,
+       "expr": "grin"
+      },
+      {
+       "char": "me",
+       "pos": [
+        0,
+        3.4
+       ],
+       "action": "tired",
+       "yaw": 0,
+       "expr": "sleepy"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "dist": 7,
+      "az": 20
+     }
+    },
+    {
+     "set": "street",
+     "mood": "night",
+     "actors": [
+      {
+       "char": "drummer",
+       "pos": [
+        -4.5,
+        2.2
+       ],
+       "action": "drum",
+       "phase": 0.1,
+       "expr": "grin"
+      },
+      {
+       "char": "drummer2",
+       "pos": [
+        4.5,
+        2.2
+       ],
+       "action": "drum",
+       "phase": 0.3,
+       "expr": "grin"
+      },
+      {
+       "char": "me",
+       "pos": [
+        0,
+        4.0
+       ],
+       "action": "tired",
+       "yaw": 0,
+       "expr": "sleepy"
+      }
+     ],
+     "props": [
+      {
+       "type": "drum",
+       "name": "d1",
+       "pos": [
+        -4.5,
+        1.55,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ]
+      },
+      {
+       "type": "drum",
+       "name": "d2",
+       "pos": [
+        4.5,
+        1.55,
+        0.75
+       ],
+       "color": [
+        0.85,
+        0.85,
+        0.9
+       ]
+      }
+     ],
+     "camera": {
+      "type": "orbit",
+      "target": "me",
+      "dist": 8,
+      "az": 0,
+      "sweep": 40,
+      "height": 3
+     }
+    }
+   ]
+  },
+  {
+   "text": "The fire chief did an interpretive dance. The librarian started a rap battle.",
+   "sfx": [
+    {
+     "name": "crowd_cheer",
+     "at": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "mood": "dusk",
+     "actors": [
+      {
+       "char": "towny2",
+       "pos": [
+        -1,
+        1.2
+       ],
+       "action": "dance",
+       "yaw": 0,
+       "expr": "grin"
+      }
+     ],
+     "camera": {
+      "type": "orbit",
+      "target": "towny2",
+      "dist": 4.5,
+      "az": 0,
+      "sweep": 60
+     }
+    },
+    {
+     "set": "street",
+     "mood": "dusk",
+     "actors": [
+      {
+       "char": "pell",
+       "pos": [
+        1,
+        1.2
+       ],
+       "action": "talk",
+       "yaw": 0,
+       "expr": "angry"
+      },
+      {
+       "char": "towny1",
+       "pos": [
+        -1,
+        1.2
+       ],
+       "action": "talk",
+       "yaw": 0,
+       "look_at": "pell",
+       "expr": "grin",
+       "phase": 0.4
+      }
+     ],
+     "camera": {
+      "type": "low",
+      "target": "pell",
+      "target2": "towny1",
+      "dist": 5,
+      "height": 0.8,
+      "az": 0,
+      "yaw": 0
+     }
+    }
+   ]
+  },
+  {
+   "text": "By Monday morning, I begged them. Please. Let me be bored.",
+   "shots": [
+    {
+     "set": "street",
+     "mood": "morning",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        0,
+        1.5
+       ],
+       "action": "tired",
+       "yaw": 0,
+       "expr": "sad"
+      },
+      {
+       "char": "mayor",
+       "pos": [
+        2.2,
+        2.0
+       ],
+       "action": "idle",
+       "look_at": "me",
+       "expr": "surprised"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "target2": "mayor",
+      "dist": 5.5,
+      "az": 0,
+      "yaw": 0
+     }
+    }
+   ]
+  },
+  {
+   "text": "The mayor wiped away a single tear. And the parade marched off into the sunrise.",
+   "sfx": [
+    {
+     "name": "drums",
+     "at": 0.5,
+     "gain": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "mood": "morning",
+     "actors": [
+      {
+       "char": "mayor",
+       "pos": [
+        2.2,
+        2.0
+       ],
+       "action": "nod",
+       "look_at": "me",
+       "expr": "sad"
+      },
+      {
+       "char": "me",
+       "pos": [
+        0,
+        1.5
+       ],
+       "action": "idle",
+       "look_at": "mayor",
+       "expr": "sad"
+      }
+     ],
+     "camera": {
+      "pos": [
+       -0.2,
+       -1.9,
+       2.9
+      ],
+      "pos_end": [
+       0.4,
+       -1.2,
+       2.8
+      ],
+      "look": [
+       2.2,
+       2.0,
+       2.4
+      ]
+     }
+    },
+    {
+     "set": "street",
+     "mood": "morning",
+     "actors": [
+      {
+       "char": "drummer",
+       "pos": [
+        2,
+        -0.6
+       ],
+       "action": "drum",
+       "to": [
+        14,
+        -0.6
+       ],
+       "yaw": -90,
+       "expr": "smile"
+      },
+      {
+       "char": "drummer2",
+       "pos": [
+        0,
+        -0.6
+       ],
+       "action": "drum",
+       "to": [
+        12,
+        -0.6
+       ],
+       "yaw": -90,
+       "expr": "smile",
+       "phase": 0.2
+      },
+      {
+       "char": "mayor",
+       "pos": [
+        -2.5,
+        -0.6
+       ],
+       "action": "wave",
+       "to": [
+        9.5,
+        -0.6
+       ],
+       "yaw": -90,
+       "expr": "smile"
+      },
+      {
+       "char": "me",
+       "pos": [
+        0,
+        1.6
+       ],
+       "action": "idle",
+       "yaw": 0,
+       "expr": "neutral"
+      }
+     ],
+     "props": [
+      {
+       "type": "drum",
+       "name": "d1",
+       "pos": [
+        1.35,
+        -0.6,
+        0.75
+       ],
+       "anim": {
+        "type": "move",
+        "to": [
+         13.35,
+         -0.6,
+         0.75
+        ],
+        "ease": true
+       }
+      },
+      {
+       "type": "drum",
+       "name": "d2",
+       "pos": [
+        -0.65,
+        -0.6,
+        0.75
+       ],
+       "anim": {
+        "type": "move",
+        "to": [
+         11.35,
+         -0.6,
+         0.75
+        ],
+        "ease": true
+       }
+      }
+     ],
+     "camera": {
+      "type": "wide",
+      "target": "me",
+      "dist": 12,
+      "height": 4,
+      "az": -15
+     }
+    }
+   ]
+  },
+  {
+   "text": "Silence. Peace. Perfect, beautiful boredom.",
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        0,
+        2.2
+       ],
+       "action": "lie",
+       "yaw": 90,
+       "expr": "smile"
+      }
+     ],
+     "camera": {
+      "pos": [
+       0.5,
+       0.6,
+       7.5
+      ],
+      "pos_end": [
+       0.3,
+       1.4,
+       5.5
+      ],
+      "look": [
+       0,
+       2.3,
+       0.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then my little sister wandered outside, stretched, and opened her mouth.",
+   "sfx": [
+    {
+     "name": "door_creak",
+     "at": 0.05
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "sister",
+       "pos": [
+        0,
+        4.2
+       ],
+       "action": "walk",
+       "to": [
+        0,
+        2.8
+       ],
+       "move_span": [
+        0,
+        0.4
+       ],
+       "expr": "neutral",
+       "segments": [
+        {
+         "at": 0.45,
+         "action": "yawn",
+         "expr": "sleepy"
+        }
+       ]
+      },
+      {
+       "char": "me",
+       "pos": [
+        1.6,
+        2.2
+       ],
+       "action": "lie",
+       "yaw": 90,
+       "expr": "smile"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "sister",
+      "dist": 5,
+      "az": 10,
+      "aim_h": 1.6,
+      "yaw": 0
+     }
+    }
+   ]
+  },
+  {
+   "text": "I'm so bor...",
+   "speaker": "sister",
+   "pause": 0.1,
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "sister",
+       "pos": [
+        0,
+        2.8
+       ],
+       "action": "talk",
+       "yaw": 0,
+       "expr": "sleepy"
+      }
+     ],
+     "camera": {
+      "type": "closeup",
+      "target": "sister",
+      "dist": 2.6,
+      "az": 0,
+      "aim_h": 1.7
+     }
+    }
+   ]
+  },
+  {
+   "text": "I have never run so fast in my life.",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.0
+    },
+    {
+     "name": "footsteps_run",
+     "at": 0.05
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        6,
+        1.6
+       ],
+       "action": "panic",
+       "to": [
+        0.8,
+        2.6
+       ],
+       "expr": "scared"
+      },
+      {
+       "char": "sister",
+       "pos": [
+        0,
+        2.8
+       ],
+       "action": "idle",
+       "yaw": 0,
+       "expr": "surprised"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "dist": 6,
+      "az": -30,
+      "yaw": -90,
+      "smooth": 0.05,
+      "shake": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "But somewhere down the street, a trumpet was already warming up.",
+   "stinger": true,
+   "sfx": [
+    {
+     "name": "trumpet_warmup",
+     "at": 0.45
+    },
+    {
+     "name": "stinger_comedy",
+     "at": 0.75
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "drummer2",
+       "pos": [
+        -18,
+        -0.6
+       ],
+       "action": "trumpet",
+       "yaw": 0,
+       "expr": "sus",
+       "as": "trumpeter"
+      }
+     ],
+     "props": [
+      {
+       "type": "trumpet",
+       "name": "tr",
+       "pos": [
+        -18,
+        -1.35,
+        2.18
+       ],
+       "rot": -90
+      }
+     ],
+     "camera": {
+      "type": "push_in",
+      "target": "trumpeter",
+      "dist": 7,
+      "dist_end": 3.2,
+      "az": -10,
+      "aim_h": 2.2
+     }
+    }
+   ]
+  }
+ ]
+}

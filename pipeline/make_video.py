@@ -35,8 +35,8 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1
-Style: Speak,Inter Display Black,96,&H00C8B4FF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1
+Style: Cap,Inter Display Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1
+Style: Speak,Inter Display Black,92,&H00C8B4FF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1
 Style: Hook,Inter Display Black,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,-1,0,0,0,100,100,0,0,3,16,0,8,70,70,170,1
 
 [Events]
@@ -65,8 +65,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         # chunk into groups of up to 3 words, break on punctuation
         chunks, cur = [], []
         for i, w in enumerate(words):
+            if cur and sum(len(words[j]) + 1 for j in cur) + len(w) > 15:
+                chunks.append(cur)
+                cur = []
             cur.append(i)
-            if len(cur) == 3 or re.search(r"[.,!?;:—]$", w) or (len(cur) == 2 and len(w) > 9):
+            if len(cur) == 3 or re.search(r"[.,!?;:—]$", w):
                 chunks.append(cur)
                 cur = []
         if cur:

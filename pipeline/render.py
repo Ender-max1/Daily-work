@@ -370,6 +370,9 @@ def pose_char(ch, a, T, u, fps, ctx):
             ty_ = tgt * D2R
         dd = (ty_ - yaw + math.pi) % (2 * math.pi) - math.pi
         yaw = yaw + dd * k
+    if "z_to" in a:
+        zs = a.get("z_span", [0.2, 0.5])
+        z = lerp(z, a["z_to"], ease((u - zs[0]) / max(1e-4, zs[1] - zs[0])))
     P = dict(x=x, y=y, z=z, yaw=yaw, rx=0.0, ry=0.0, hipz=0.0, hiprx=0.0, hipry=0.0,
              leg=[0.0, 0.0], arm=[[0, 0, 0], [0, 0, 0]], head=[0.0, 0.0, 0.0])
     ph = a.get("phase", 0.0)
@@ -564,11 +567,11 @@ def apply_pose(ch, P, f):
 
 # ----------------------------------------------------------------------------- sets
 MOODS = {
-    "day": dict(sky=(0.42, 0.66, 1.0), sky_str=0.9, sun=(1.0, 0.95, 0.85), sun_e=3.2, sun_rot=(50, 10, 35), lamps=False),
+    "day": dict(sky=(0.42, 0.66, 1.0), sky_str=0.55, sun=(1.0, 0.95, 0.85), sun_e=2.3, sun_rot=(50, 10, 35), lamps=False),
     "dusk": dict(sky=(0.95, 0.5, 0.38), sky_str=0.55, sun=(1.0, 0.55, 0.3), sun_e=2.2, sun_rot=(76, 0, -60), lamps=True),
     "night": dict(sky=(0.04, 0.055, 0.15), sky_str=0.18, sun=(0.55, 0.65, 1.0), sun_e=0.18, sun_rot=(40, 0, 120), lamps=True),
     "eerie": dict(sky=(0.12, 0.03, 0.06), sky_str=0.2, sun=(0.7, 0.3, 0.4), sun_e=0.15, sun_rot=(40, 0, 120), lamps=True),
-    "morning": dict(sky=(0.7, 0.8, 1.0), sky_str=0.8, sun=(1.0, 0.85, 0.65), sun_e=2.8, sun_rot=(68, 0, -20), lamps=False),
+    "morning": dict(sky=(0.7, 0.8, 1.0), sky_str=0.5, sun=(1.0, 0.85, 0.65), sun_e=2.1, sun_rot=(68, 0, -20), lamps=False),
 }
 
 
@@ -723,14 +726,14 @@ def build_set(setdef, ctx):
         box((2.5, 0.05, 2.3), (wx, 7.1, 2.8), material=mat(skyc, emit=1.2 if not night else 0.6), name="wsky")
         # light
         ld = bpy.data.lights.new("ceil", "AREA")
-        ld.energy = 900 if not night else 520
+        ld.energy = 420 if not night else 420
         ld.size = 3
         ld.color = (1.0, 0.9, 0.75)
         lo = link(bpy.data.objects.new("ceil", ld))
         lo.location = (0, 1.5, 5.8)
         ctx["lamps"]["ceil"] = (None, ld, (0, 1.5))
         fl = bpy.data.lights.new("fill", "AREA")
-        fl.energy = 250
+        fl.energy = 110
         fl.size = 6
         fo = link(bpy.data.objects.new("fill", fl))
         fo.location = (0, -6, 3)
@@ -804,6 +807,7 @@ def build_prop(p, ctx):
     elif t == "mailbox":
         box((0.18, 0.18, 1.2), (0, 0, 0.6), (0.3, 0.3, 0.3), root)
         body = box((0.7, 1.0, 0.6), (0, 0, 1.45), col, root, bevel=0.05, name="mb_body")
+        box((0.56, 0.02, 0.44), (0, -0.505, 1.45), (0.03, 0.03, 0.05), root, name="mb_mouth")
         lid = empty("mb_lid", (0, -0.5, 1.15), root)
         box((0.72, 0.06, 0.62), (0, -0.02, 0.31), tuple(v * 0.8 for v in col), lid, name="mb_lidm")
         flag = empty("mb_flag", (0.38, 0.2, 1.5), root)
@@ -1029,7 +1033,7 @@ def cam_track(shot, ctx, actors_track, n, fps):
         return [0, 0, 1.8]
 
     base_yaw = 0.0
-    if tgt in actors_track:
+    if isinstance(tgt, str) and tgt in actors_track:
         base_yaw = actors_track[tgt][0][3]
     if "yaw" in C:
         base_yaw = C["yaw"] * D2R
