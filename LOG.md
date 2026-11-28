@@ -35,3 +35,22 @@
 - Always re-run `--stage plan` after editing a story; the renderer reads `timeline.json`, not the story.
 - Preview mode (`render.py ... --preview`) renders one mid-frame per shot in ~2 min — use it for QA
   before every full render.
+
+### Produced this run
+| Video | Duration | Size | Render | Post |
+|---|---|---|---|---|
+| itt001-lamplight (creepy) | 65.8 s | 19.6 MB | 45.7 min (1579 frames, 1.74 s/frame incl. contention from previews) | 80 s |
+| itt002-bored (absurd-funny) | 65.5 s | 18.9 MB | 46.4 min (1572 frames) | 82 s |
+| itt003-blue-mailbox (mystery → wholesome) | 63.6 s | 15.7 MB | 41.8 min | 82 s |
+
+- A ~20 MB MP4 push took about 4 s; no LFS needed.
+- All three passed the QA gate: 1080×1920 H.264 yuv420p 24 fps + AAC, about −14 LUFS, no black frames (blackdetect), no silence over 1.5 s, captions legible at 69% height.
+- Total wall time was about 3 h, including about 1 h of first-run setup and debugging. Chaining render → post → next render (`/tmp/work/chain.sh` pattern) kept the CPU busy while QA happened in parallel.
+
+### Next-run improvement plan
+1. Faces read only from the front: add a shot-level check that warns when the camera sees the back of the speaking/focused character's head, unless the screenplay allows it.
+2. Props held in hands: parent letters, trumpets and drums to the arm pivot (`attach: "me.arm_r"`) instead of floating them.
+3. Add falling and tipping prop animation (a tree falling over its base) and simple squash/stretch on jumps.
+4. A larger crowd kit: auto-generate N background extras with random colors for crowd scenes.
+5. Try 6 spp on close-ups only, and render night scenes at 5 spp with fewer lamps. Aim for 1.3 s/frame.
+6. Character voices: check for any other Piper voices on the GitHub releases to give the cast more variety.

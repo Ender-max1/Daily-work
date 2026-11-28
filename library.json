@@ -20,5 +20,16 @@
   "path": "videos/itt002-bored/final.mp4",
   "thumb": "videos/itt002-bored/thumb.jpg",
   "date": "2026-11-28"
+ },
+ {
+  "id": "itt003-blue-mailbox",
+  "title": "In This Town, You Never Open the Blue Mailbox",
+  "logline": "A nervous new kid opens the mailbox nobody touches and finds daily letters that are always right. Then he recognizes the handwriting.",
+  "tone": "mystery \u2192 wholesome twist",
+  "duration_s": 63.6,
+  "size_mb": 15.66,
+  "path": "videos/itt003-blue-mailbox/final.mp4",
+  "thumb": "videos/itt003-blue-mailbox/thumb.jpg",
+  "date": "2026-11-28"
  }
 ]

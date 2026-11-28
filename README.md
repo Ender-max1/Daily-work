@@ -6,12 +6,13 @@ Everything is generated in this repo, offline: no paid APIs, no stock footage, n
 
 Open **[index.html](index.html)** (download the branch and open it locally) for a playable dashboard.
 
-## Library (2 finished)
+## Library (3 finished)
 
 | Video | Tone | Length | Size | Logline | Notes |
 |---|---|---|---|---|---|
 | [In This Town, You Never Walk Between the Lamps](videos/itt001-lamplight/final.mp4) | creepy (soft twist) | 65.8 s | 19.64 MB | A kid misses the last bus and has to walk six streetlights home after nine. Every lamp behind him goes dark. The thing in the dark wasn't hunting him. | [report](videos/itt001-lamplight/report.md) |
 | [In This Town, You Never Say "I'm Bored"](videos/itt002-bored/final.mp4) | absurd-funny | 65.5 s | 18.92 MB | One kid breaks the town's oldest rule out of pure boredom, and the entire town shows up to entertain him. For three days. | [report](videos/itt002-bored/report.md) |
+| [In This Town, You Never Open the Blue Mailbox](videos/itt003-blue-mailbox/final.mp4) | mystery → wholesome twist | 63.6 s | 15.66 MB | A nervous new kid opens the mailbox nobody touches and finds daily letters that are always right. Then he recognizes the handwriting. | [report](videos/itt003-blue-mailbox/report.md) |
 
 ## How it works
 
@@ -52,7 +53,7 @@ Edit **`queue.json`**. Each entry: `{id, title, logline, status, notes}`.
 |---|---|---|
 | itt001-lamplight | In This Town, You Never Walk Between the Lamps | done |
 | itt002-bored | In This Town, You Never Say "I'm Bored" | done |
-| itt003-blue-mailbox | In This Town, You Never Open the Blue Mailbox | rendering |
+| itt003-blue-mailbox | In This Town, You Never Open the Blue Mailbox | done |
 | itt004-library-whistle | In This Town, You Never Whistle in the Library | idea |
 | itt005-last-cookie | In This Town, You Never Take the Last Cookie | idea |
 | itt006-333 | In This Town, You Never Look Up at 3:33 | idea |
