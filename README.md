@@ -6,11 +6,11 @@ Everything is generated in this repo, offline: no paid APIs, no stock footage, n
 
 Open **[index.html](index.html)** (download the branch and open it locally) for a playable dashboard.
 
-## Library (0 finished)
+## Library (1 finished)
 
 | Video | Tone | Length | Size | Logline | Notes |
 |---|---|---|---|---|---|
-| (none yet) | | | | | |
+| [In This Town, You Never Walk Between the Lamps](videos/itt001-lamplight/final.mp4) | creepy (soft twist) | 65.8 s | 19.64 MB | A kid misses the last bus and has to walk six streetlights home after nine. Every lamp behind him goes dark. The thing in the dark wasn't hunting him. | [report](videos/itt001-lamplight/report.md) |
 
 ## How it works
 
@@ -49,8 +49,8 @@ Edit **`queue.json`**. Each entry: `{id, title, logline, status, notes}`.
 
 | ID | Title | Status |
 |---|---|---|
-| itt001-lamplight | In This Town, You Never Walk Between the Lamps | rendering |
-| itt002-bored | In This Town, You Never Say "I'm Bored" | scripted |
+| itt001-lamplight | In This Town, You Never Walk Between the Lamps | done |
+| itt002-bored | In This Town, You Never Say "I'm Bored" | rendering |
 | itt003-blue-mailbox | In This Town, You Never Open the Blue Mailbox | scripted |
 | itt004-library-whistle | In This Town, You Never Whistle in the Library | idea |
 | itt005-last-cookie | In This Town, You Never Take the Last Cookie | idea |
