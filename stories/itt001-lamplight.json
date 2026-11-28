@@ -1,0 +1,1313 @@
+{
+ "id": "itt001-lamplight",
+ "title": "In This Town, You Never Walk Between the Lamps",
+ "tone": "creepy (soft twist)",
+ "logline": "A kid misses the last bus and has to walk six streetlights home after nine. Every lamp behind him goes dark. The thing in the dark wasn't hunting him.",
+ "hook_text": "IN THIS TOWN,\nNEVER WALK BETWEEN\nTHE LAMPS AFTER 9",
+ "music": "creepy",
+ "narrator": {
+  "voice": "en-us-ryan-medium",
+  "length_scale": 1.12,
+  "noise": 0.45,
+  "noise_w": 0.5
+ },
+ "voices": {
+  "mom": {
+   "voice": "en-us-lessac-medium",
+   "length_scale": 1.0,
+   "noise": 0.6
+  }
+ },
+ "characters": {
+  "me": {
+   "desc": "the narrator, a 12-year-old: teal hoodie, navy pants, brown flat hair, freckles",
+   "shirt": [
+    0.1,
+    0.62,
+    0.62
+   ],
+   "pants": [
+    0.12,
+    0.16,
+    0.32
+   ],
+   "skin": [
+    0.95,
+    0.76,
+    0.58
+   ],
+   "sleeves": "long",
+   "hair": {
+    "style": "flat",
+    "color": [
+     0.33,
+     0.2,
+     0.1
+    ],
+    "hood": [
+     0.08,
+     0.5,
+     0.5
+    ]
+   },
+   "face": {
+    "freckles": true
+   },
+   "scale": 0.88
+  },
+  "mom": {
+   "desc": "mom: plum sweater, dark grey pants, long black hair",
+   "shirt": [
+    0.5,
+    0.2,
+    0.42
+   ],
+   "pants": [
+    0.2,
+    0.2,
+    0.24
+   ],
+   "skin": [
+    0.86,
+    0.66,
+    0.5
+   ],
+   "sleeves": "long",
+   "hair": {
+    "style": "long",
+    "color": [
+     0.08,
+     0.06,
+     0.06
+    ]
+   },
+   "face": {
+    "lashes": true
+   },
+   "scale": 1.0
+  },
+  "shadow": {
+   "desc": "the lamp-walker: tall, pure black block figure with glowing white eyes",
+   "shirt": [
+    0.01,
+    0.01,
+    0.012
+   ],
+   "pants": [
+    0.01,
+    0.01,
+    0.012
+   ],
+   "skin": [
+    0.01,
+    0.01,
+    0.012
+   ],
+   "shoes": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "sleeves": "long",
+   "hair": {
+    "style": "none"
+   },
+   "glow_face": true,
+   "scale": 1.25
+  },
+  "neighbor": {
+   "desc": "Mr. Okafor-style neighbor (original): mustard cardigan, brown pants, grey bald-ring hair, glasses, mustache",
+   "shirt": [
+    0.85,
+    0.65,
+    0.15
+   ],
+   "pants": [
+    0.35,
+    0.25,
+    0.18
+   ],
+   "skin": [
+    0.55,
+    0.38,
+    0.26
+   ],
+   "sleeves": "long",
+   "hair": {
+    "style": "bald_ring",
+    "color": [
+     0.6,
+     0.6,
+     0.6
+    ]
+   },
+   "face": {
+    "glasses": true,
+    "mustache": true,
+    "mustache_col": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "scale": 1.0
+  }
+ },
+ "sets": {
+  "street": {
+   "type": "street",
+   "mood": "night",
+   "seed": "maple-lane",
+   "home": {
+    "x": 45,
+    "wall": [
+     0.92,
+     0.88,
+     0.7
+    ],
+    "roof": [
+     0.55,
+     0.18,
+     0.14
+    ],
+    "door": [
+     0.55,
+     0.12,
+     0.1
+    ]
+   },
+   "lamp_x": [
+    -36,
+    -27,
+    -18,
+    -9,
+    0,
+    9,
+    18,
+    27,
+    36
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "name": "busstop",
+     "pos": [
+      -34,
+      -1.2
+     ],
+     "text": "BUS",
+     "color": [
+      0.1,
+      0.35,
+      0.75
+     ],
+     "w": 1.4
+    }
+   ]
+  },
+  "home_in": {
+   "type": "room",
+   "variant": "living",
+   "mood": "night",
+   "seed": "home",
+   "wall": [
+    0.78,
+    0.72,
+    0.62
+   ],
+   "couch": [
+    0.45,
+    0.3,
+    0.35
+   ],
+   "window_x": -2.5
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, you never walk between the streetlights after nine.",
+   "sfx": [
+    {
+     "name": "drone_hit",
+     "at": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -30.2,
+        -1.2
+       ],
+       "action": "look_around",
+       "expr": "worried"
+      }
+     ],
+     "camera": {
+      "type": "low",
+      "target": "me",
+      "dist": 5.0,
+      "dist_end": 3.0,
+      "height": 0.7,
+      "az": 20,
+      "aim_h": 2.2
+     }
+    }
+   ]
+  },
+  {
+   "text": "Everyone stays inside the circles of light. Everyone.",
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -30.2,
+        -1.2
+       ],
+       "action": "idle",
+       "expr": "worried"
+      }
+     ],
+     "camera": {
+      "type": "wide",
+      "target": "me",
+      "dist": 14,
+      "dist_end": 11,
+      "height": 6,
+      "az": -25
+     }
+    }
+   ]
+  },
+  {
+   "text": "Nobody ever says why. The grown-ups just check their watches and walk a little faster.",
+   "sfx": [
+    {
+     "name": "footsteps_walk",
+     "at": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "mood": "dusk",
+     "actors": [
+      {
+       "char": "neighbor",
+       "pos": [
+        -6,
+        -0.8
+       ],
+       "to": [
+        -14,
+        -0.8
+       ],
+       "action": "walk",
+       "expr": "worried"
+      },
+      {
+       "char": "me",
+       "pos": [
+        -17,
+        -1.2
+       ],
+       "action": "idle",
+       "look_at": "neighbor",
+       "expr": "sus"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "neighbor",
+      "dist": 7,
+      "az": -60,
+      "smooth": 0.3
+     },
+     "weight": 1.2
+    }
+   ]
+  },
+  {
+   "text": "So of course, the night I missed the last bus, it was nine oh two.",
+   "sfx": [
+    {
+     "name": "engine_away",
+     "at": 0.05
+    },
+    {
+     "name": "footsteps_run",
+     "at": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "weight": 1.2,
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -24,
+        -1.0
+       ],
+       "to": [
+        -30,
+        -1.0
+       ],
+       "action": "run",
+       "expr": "surprised",
+       "move_span": [
+        0,
+        0.6
+       ],
+       "segments": [
+        {
+         "at": 0.62,
+         "action": "shrug",
+         "expr": "sad"
+        }
+       ]
+      }
+     ],
+     "props": [
+      {
+       "type": "bus",
+       "name": "bus",
+       "pos": [
+        -30,
+        -3.2,
+        0
+       ],
+       "color": [
+        0.95,
+        0.75,
+        0.1
+       ],
+       "anim": {
+        "type": "move",
+        "to": [
+         -58,
+         -3.2,
+         0
+        ],
+        "span": [
+         0,
+         1
+        ],
+        "ease": false
+       }
+      }
+     ],
+     "camera": {
+      "type": "pan",
+      "target": "me",
+      "dist": 9,
+      "az": -35,
+      "travel": 4
+     }
+    }
+   ]
+  },
+  {
+   "text": "My house was six lamps away. I could do six lamps.",
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -31,
+        -1.0
+       ],
+       "to": [
+        -26,
+        -1.0
+       ],
+       "action": "walk",
+       "expr": "worried"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "dist": 6.5,
+      "az": 75,
+      "smooth": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "text": "Lamp one. Fine. Lamp two. Fine.",
+   "sfx": [
+    {
+     "name": "footsteps_walk",
+     "at": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -24,
+        -1.0
+       ],
+       "to": [
+        -17,
+        -1.0
+       ],
+       "action": "walk",
+       "expr": "neutral"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "dist": 9,
+      "az": 40,
+      "smooth": 0.3
+     }
+    },
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -15,
+        -1.0
+       ],
+       "to": [
+        -9,
+        -1.0
+       ],
+       "action": "walk",
+       "expr": "neutral"
+      }
+     ],
+     "camera": {
+      "type": "high",
+      "target": "me",
+      "dist": 7,
+      "height": 8,
+      "az": -30,
+      "smooth": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "text": "At lamp three, I heard footsteps that weren't mine.",
+   "sfx": [
+    {
+     "name": "footsteps_heavy",
+     "at": 0.35
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -6,
+        -1.0
+       ],
+       "to": [
+        -3.5,
+        -1.0
+       ],
+       "action": "walk",
+       "expr": "neutral",
+       "move_span": [
+        0,
+        0.45
+       ],
+       "segments": [
+        {
+         "at": 0.5,
+         "action": "stare",
+         "expr": "worried"
+        }
+       ]
+      }
+     ],
+     "camera": {
+      "type": "closeup",
+      "target": "me",
+      "dist": 3.2,
+      "az": 60,
+      "smooth": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "text": "They stopped when I stopped.",
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -3.5,
+        -1.0
+       ],
+       "action": "stare",
+       "yaw": 90,
+       "expr": "scared"
+      }
+     ],
+     "camera": {
+      "type": "push_in",
+      "target": "me",
+      "dist": 4.0,
+      "dist_end": 2.2,
+      "az": -60,
+      "shake": 0.6,
+      "aim_h": 2.45
+     }
+    }
+   ]
+  },
+  {
+   "text": "I took one step. So did they.",
+   "sfx": [
+    {
+     "name": "footsteps_heavy",
+     "at": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -3.5,
+        -1.0
+       ],
+       "to": [
+        -2.8,
+        -1.0
+       ],
+       "action": "sneak",
+       "expr": "scared",
+       "move_span": [
+        0,
+        0.35
+       ],
+       "segments": [
+        {
+         "at": 0.4,
+         "action": "stare"
+        }
+       ]
+      }
+     ],
+     "camera": {
+      "type": "low",
+      "target": "me",
+      "dist": 4,
+      "height": 0.5,
+      "az": -70,
+      "shake": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "text": "Then the lamp behind me went out.",
+   "sfx": [
+    {
+     "name": "lamp_off",
+     "at": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -3.5,
+        -1.0
+       ],
+       "action": "look_back",
+       "yaw": 90,
+       "expr": "scared"
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp3",
+       "off_at": 0.5
+      }
+     ],
+     "camera": {
+      "pos": [
+       3,
+       -6,
+       2.2
+      ],
+      "pos_end": [
+       2.4,
+       -5.6,
+       2.2
+      ],
+      "look": [
+       -6,
+       -1,
+       2.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "text": "And the one behind that.",
+   "sfx": [
+    {
+     "name": "lamp_off",
+     "at": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -3.5,
+        -1.0
+       ],
+       "action": "stare",
+       "yaw": -90,
+       "expr": "scared"
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp3",
+       "off_at": 0.0,
+       "flicker": false
+      },
+      {
+       "lamp": "lamp2",
+       "off_at": 0.45
+      }
+     ],
+     "camera": {
+      "pos": [
+       -1.5,
+       -3.6,
+       2.7
+      ],
+      "pos_end": [
+       -1.2,
+       -3.4,
+       2.7
+      ],
+      "look": [
+       -14,
+       -1.5,
+       2.6
+      ],
+      "shake": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "text": "I didn't look back. I ran.",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.3
+    },
+    {
+     "name": "footsteps_run",
+     "at": 0.35
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -3.5,
+        -1.0
+       ],
+       "to": [
+        8,
+        -1.0
+       ],
+       "action": "run",
+       "expr": "scared",
+       "move_span": [
+        0.25,
+        1.0
+       ]
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp3",
+       "off_at": 0.0,
+       "flicker": false
+      },
+      {
+       "lamp": "lamp2",
+       "off_at": 0.0,
+       "flicker": false
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "dist": 5.5,
+      "az": 90,
+      "yaw": 90,
+      "shake": 0.8,
+      "smooth": 0.04
+     }
+    }
+   ]
+  },
+  {
+   "text": "Lamp four. Lamp five. The dark was catching up, one bulb at a time.",
+   "sfx": [
+    {
+     "name": "footsteps_run",
+     "at": 0.0
+    },
+    {
+     "name": "lamp_off",
+     "at": 0.35
+    },
+    {
+     "name": "lamp_off",
+     "at": 0.72
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        9,
+        -1.0
+       ],
+       "to": [
+        26,
+        -1.0
+       ],
+       "action": "run",
+       "expr": "scared"
+      },
+      {
+       "char": "shadow",
+       "pos": [
+        -4,
+        -1.0
+       ],
+       "to": [
+        12,
+        -1.0
+       ],
+       "action": "walk",
+       "expr": "neutral"
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp2",
+       "off_at": 0.0,
+       "flicker": false
+      },
+      {
+       "lamp": "lamp3",
+       "off_at": 0.0,
+       "flicker": false
+      },
+      {
+       "lamp": "lamp4",
+       "off_at": 0.4
+      },
+      {
+       "lamp": "lamp5",
+       "off_at": 0.75
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "dist": 8,
+      "az": -20,
+      "yaw": 90,
+      "smooth": 0.05,
+      "shake": 0.5,
+      "lens": 26
+     }
+    }
+   ]
+  },
+  {
+   "text": "I hit my front door so hard the porch light buzzed.",
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.25
+    },
+    {
+     "name": "buzz",
+     "at": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        45,
+        2.0
+       ],
+       "to": [
+        45,
+        3.8
+       ],
+       "action": "run",
+       "expr": "scared",
+       "move_span": [
+        0,
+        0.3
+       ],
+       "segments": [
+        {
+         "at": 0.32,
+         "action": "knock",
+         "expr": "scared"
+        }
+       ]
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp8",
+       "off_at": 0.0,
+       "flicker": false
+      },
+      {
+       "lamp": "lamp7",
+       "off_at": 0.0,
+       "flicker": false
+      }
+     ],
+     "camera": {
+      "pos": [
+       47.5,
+       -2.5,
+       2.2
+      ],
+      "pos_end": [
+       46.6,
+       -0.2,
+       2.4
+      ],
+      "look": [
+       45,
+       4,
+       2.0
+      ],
+      "shake": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mom yanked me inside and locked all three locks.",
+   "sfx": [
+    {
+     "name": "door_slam",
+     "at": 0.15
+    },
+    {
+     "name": "lock",
+     "at": 0.5
+    },
+    {
+     "name": "lock",
+     "at": 0.62
+    },
+    {
+     "name": "lock",
+     "at": 0.74
+    }
+   ],
+   "shots": [
+    {
+     "set": "home_in",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        3.6,
+        3.6
+       ],
+       "to": [
+        1.6,
+        2.6
+       ],
+       "action": "run",
+       "expr": "scared",
+       "move_span": [
+        0,
+        0.3
+       ],
+       "segments": [
+        {
+         "at": 0.32,
+         "action": "tired",
+         "expr": "worried"
+        }
+       ]
+      },
+      {
+       "char": "mom",
+       "pos": [
+        4.6,
+        4.2
+       ],
+       "action": "reach",
+       "yaw": 90,
+       "expr": "worried"
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "target2": "mom",
+      "dist": 7.5,
+      "az": 0,
+      "yaw": 0
+     }
+    }
+   ]
+  },
+  {
+   "text": "Why were you walking with someone?",
+   "speaker": "mom",
+   "shots": [
+    {
+     "set": "home_in",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        1.6,
+        2.6
+       ],
+       "action": "idle",
+       "look_at": "mom",
+       "expr": "worried"
+      },
+      {
+       "char": "mom",
+       "pos": [
+        3.6,
+        3.4
+       ],
+       "action": "talk",
+       "look_at": "me",
+       "expr": "worried"
+      }
+     ],
+     "camera": {
+      "type": "ots",
+      "target": "me",
+      "target2": "mom",
+      "side": 1
+     }
+    }
+   ]
+  },
+  {
+   "text": "I said I was alone. She just pointed at the window.",
+   "shots": [
+    {
+     "set": "home_in",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        1.6,
+        2.6
+       ],
+       "action": "shrug",
+       "look_at": "mom",
+       "expr": "sad",
+       "segments": [
+        {
+         "at": 0.55,
+         "action": "stare",
+         "expr": "worried"
+        }
+       ],
+       "turn_to": 0,
+       "turn_span": [
+        0.6,
+        0.85
+       ]
+      },
+      {
+       "char": "mom",
+       "pos": [
+        3.6,
+        3.4
+       ],
+       "action": "idle",
+       "look_at": "me",
+       "expr": "worried",
+       "segments": [
+        {
+         "at": 0.5,
+         "action": "point",
+         "expr": "scared"
+        }
+       ],
+       "turn_to": -170,
+       "turn_span": [
+        0.45,
+        0.6
+       ]
+      }
+     ],
+     "camera": {
+      "type": "medium",
+      "target": "me",
+      "target2": "mom",
+      "dist": 6,
+      "az": 0,
+      "yaw": 0,
+      "smooth": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "text": "Outside, under the last lamp, the thing from the street was standing perfectly still.",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "shadow",
+       "pos": [
+        40.4,
+        -1.4
+       ],
+       "action": "stare",
+       "yaw": 20,
+       "expr": "neutral"
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp7",
+       "off_at": 0.0,
+       "flicker": false
+      }
+     ],
+     "camera": {
+      "type": "dolly_in",
+      "target": "shadow",
+      "dist": 11,
+      "dist_end": 6,
+      "az": -20,
+      "height": 3.0
+     }
+    }
+   ]
+  },
+  {
+   "text": "Everyone knows the rule. Nobody ever told me what it was for.",
+   "shots": [
+    {
+     "set": "home_in",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -2.5,
+        5.4
+       ],
+       "action": "stare",
+       "yaw": 150,
+       "expr": "worried"
+      }
+     ],
+     "camera": {
+      "type": "orbit",
+      "target": "me",
+      "dist": 3.4,
+      "az": 110,
+      "sweep": 30,
+      "yaw": 150
+     }
+    }
+   ]
+  },
+  {
+   "text": "It wasn't chasing me.",
+   "shots": [
+    {
+     "set": "home_in",
+     "actors": [
+      {
+       "char": "me",
+       "pos": [
+        -2.5,
+        5.6
+       ],
+       "action": "stare",
+       "yaw": 0,
+       "expr": "surprised"
+      }
+     ],
+     "camera": {
+      "type": "push_in",
+      "target": "me",
+      "dist": 4.0,
+      "dist_end": 2.6,
+      "az": 0,
+      "yaw": 0
+     }
+    }
+   ]
+  },
+  {
+   "text": "It was walking me home.",
+   "stinger": true,
+   "sfx": [
+    {
+     "name": "stinger_soft",
+     "at": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "shadow",
+       "pos": [
+        40.4,
+        -1.4
+       ],
+       "action": "wave",
+       "yaw": 20,
+       "expr": "neutral"
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp7",
+       "off_at": 0.0,
+       "flicker": false
+      }
+     ],
+     "camera": {
+      "type": "closeup",
+      "target": "shadow",
+      "dist": 4.2,
+      "az": -10,
+      "aim_h": 2.2
+     }
+    }
+   ]
+  },
+  {
+   "text": "It waved goodnight. And then, the last light went out.",
+   "sfx": [
+    {
+     "name": "lamp_off",
+     "at": 0.62
+    },
+    {
+     "name": "drone_hit",
+     "at": 0.66
+    }
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "actors": [
+      {
+       "char": "shadow",
+       "pos": [
+        40.4,
+        -1.4
+       ],
+       "action": "wave",
+       "yaw": 20,
+       "expr": "neutral",
+       "segments": [
+        {
+         "at": 0.55,
+         "action": "stare"
+        }
+       ]
+      }
+     ],
+     "lights": [
+      {
+       "lamp": "lamp7",
+       "off_at": 0.0,
+       "flicker": false
+      },
+      {
+       "lamp": "lamp8",
+       "off_at": 0.62
+      }
+     ],
+     "camera": {
+      "type": "wide",
+      "target": "shadow",
+      "dist": 13,
+      "dist_end": 12,
+      "height": 4,
+      "az": -30
+     }
+    }
+   ]
+  }
+ ],
+ "pause": 0.38
+}

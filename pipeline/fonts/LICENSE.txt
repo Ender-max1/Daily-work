@@ -1,0 +1,1 @@
+InterDisplay-Black.otf: Inter typeface by Rasmus Andersson, SIL Open Font License 1.1 (copied from Ubuntu fonts-inter package).
