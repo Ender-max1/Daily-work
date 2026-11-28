@@ -12,16 +12,16 @@
   "id": "itt002-bored",
   "title": "In This Town, You Never Say \"I'm Bored\"",
   "logline": "Say it once and the whole town shows up to entertain you. For three days.",
-  "status": "rendering",
+  "status": "done",
   "notes": "absurd-funny",
   "created": "2026-11-28",
-  "finished": null
+  "finished": "2026-11-28"
  },
  {
   "id": "itt003-blue-mailbox",
   "title": "In This Town, You Never Open the Blue Mailbox",
   "logline": "Daily letters that are always right, in handwriting he slowly recognizes.",
-  "status": "scripted",
+  "status": "rendering",
   "notes": "mystery to wholesome twist",
   "created": "2026-11-28",
   "finished": null

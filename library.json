@@ -9,5 +9,16 @@
   "path": "videos/itt001-lamplight/final.mp4",
   "thumb": "videos/itt001-lamplight/thumb.jpg",
   "date": "2026-11-28"
+ },
+ {
+  "id": "itt002-bored",
+  "title": "In This Town, You Never Say \"I'm Bored\"",
+  "logline": "One kid breaks the town's oldest rule out of pure boredom, and the entire town shows up to entertain him. For three days.",
+  "tone": "absurd-funny",
+  "duration_s": 65.5,
+  "size_mb": 18.92,
+  "path": "videos/itt002-bored/final.mp4",
+  "thumb": "videos/itt002-bored/thumb.jpg",
+  "date": "2026-11-28"
  }
 ]
